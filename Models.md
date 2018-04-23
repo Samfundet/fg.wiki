@@ -1,5 +1,5 @@
 # Models
-    Vi har delt opp modellene i 2 deler, fg_auth og api. Dette for å gjøre det mer oversiktelig.Vi har lagt innlogging og brukere til fg_auth, resten(som skal brukes av frontend og api-delen av applikasjonen,som du skal kunne hente ut med GET, POST) er lagt til api
+Vi har delt opp modellene i 2 deler, fg_auth og api. Dette for å gjøre det mer oversiktelig.Vi har lagt innlogging og brukere til fg_auth, resten(som skal brukes av frontend og api-delen av applikasjonen,som du skal kunne hente ut med GET, POST) er lagt til api
 
 ## Forkortelser:
 |Forkortelse|Verbose|
